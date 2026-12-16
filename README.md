@@ -70,6 +70,25 @@ All numbers below were measured on one PC, with the release ZIP as published: no
 - **First start, new install** (no cache): 10 min 53 s in the launcher. Then about 9 s in the game, where only 20 of 90,133 pipelines were left to build, and no wait at the world's loading screen.
 - The card was about 95% busy, so on this PC the frame rate is limited by the card.
 
+### Long session (137 minutes of gameplay)
+
+The same PC: 137 minutes of gameplay (1,645 five-second windows; menus and loading screens left out). Unlike the session above, the frame rate was capped at 60 fps, some mods were running, and NVIDIA screen recording was on for part of it.
+
+| Median fps | Average fps | Min | Max | Lowest 5% | Lowest 1% |
+|---|---|---|---|---|---|
+| 45.1 | 45.9 | 24.0 | 60.9 | 35.4 | 32.2 |
+
+| Frame time | Average | P95 | P99 | Worst 5 s window |
+|---|---|---|---|---|
+| ms | 22.3 | 28.2 | 31.0 | 41.7 |
+
+| Windows under 30 fps | Under 35 fps | Under 40 fps | Over 50 ms |
+|---|---|---|---|
+| 7 of 1,645 (0.4%) | 60 (3.6%) | 338 (20.5%) | 0 |
+
+- **Card:** about 93% busy on average. Card memory at most 10.9 GB (11,161 MB), shared memory at most 1.7 GB.
+- **Lowest moments:** the five lowest windows were all in one stretch of about 3 minutes (24.0 to 28.4 fps, at 9,000 to 13,700 draws per frame).
+
 ## Community and support
 
 - Chat, help and news: [Discord](https://discord.gg/cNrZR9qhUx).
