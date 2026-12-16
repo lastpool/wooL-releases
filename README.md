@@ -1,6 +1,8 @@
 # wooL
 
-**[Download wooL 0.1.0 for Windows x64](https://github.com/lastpool/wooL-releases/releases/tag/v0.1.0)** · [Discord](https://discord.gg/cNrZR9qhUx)
+💬 [Join wooL on Discord](https://discord.gg/cNrZR9qhUx) · ☕ [Support on Ko-fi](https://ko-fi.com/lastpool)
+
+**[Download wooL 0.1.0 for Windows x64](https://github.com/lastpool/wooL-releases/releases/tag/v0.1.0)**
 
 wooL is a standalone Windows x64 compatibility layer that runs an Xbox Series title on a PC, from a copy of the game that you supply. It focuses on steady frame rates, few stutters, and a first start that's ready when you enter the world.
 
