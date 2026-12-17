@@ -4,9 +4,9 @@
 
 **[Download wooL 0.1.0 for Windows x64](https://github.com/lastpool/wooL-releases/releases/tag/v0.1.0)**
 
-wooL is a standalone Windows x64 compatibility layer that runs an Xbox Series title on a PC, from a copy of the game that you supply. It focuses on steady frame rates, few stutters, and a first start that's ready when you enter the world.
+wooL is a standalone Windows x64 compatibility layer that runs a console title on a PC, from a copy of the game that you supply. It focuses on steady frame rates, few stutters, and a first start that's ready when you enter the world.
 
-**This repository and its release ZIP contain no game files, game code, game assets, saves or caches.** You supply your own copy of the game. wooL is independent of the game's developer and publisher.
+**This repository and its release ZIP contain no game files, game assets, saves or caches.** You supply your own copy of the game. wooL is independent of the game's developer and publisher.
 
 ## Requirements
 
@@ -39,10 +39,12 @@ The first time, Windows asks once for permission to set NVIDIA's shader cache si
   - Texture uploads are sent in batches, with about 35× fewer barriers.
   - A memory allocator fix gives 0 out-of-memory retries.
 - **Mouse and keyboard:** the mouse is captured when the window is activated.
+- **Fog fix:** volumetric fog no longer breaks into blocky squares near walls.
+- **Safer saves:** wooL keeps the last 5 earlier versions of every save. The game still loads only the newest one, but if a save is overwritten by mistake, an earlier version is still there. Set `WOOL_SAVE_KEEP=0` to turn this off.
 
 ## Benchmark
 
-All numbers below were measured on one PC, with the release ZIP as published: no extra switches, and no watchers on.
+All numbers below were measured on one PC with a 0.1.0 build from before the fog and save fixes: no extra switches, and no watchers on.
 
 | Part | Model |
 |---|---|
@@ -96,6 +98,6 @@ The same PC: 137 minutes of gameplay (1,645 five-second windows; menus and loadi
 
 ## License
 
-wooL is free software under the GNU General Public License, version 3 or later. The source code is available on request through our [Discord](https://discord.gg/cNrZR9qhUx). Third-party components and their licenses are listed in `THIRD-PARTY-NOTICES.txt` in the ZIP.
+wooL is free software under the GNU General Public License, version 3 or later. The source code is at [lastpool/wooL](https://github.com/lastpool/wooL). Third-party components and their licenses are listed in `THIRD-PARTY-NOTICES.txt` in the ZIP.
 
-**SHA-256 of `wooL-0.1.0.zip`:** `80d76df4f3cd4152d7dbf17232423be71508b0749d14ca93dca4d5a178996638`
+**SHA-256 of `wooL-0.1.0.zip`:** `f689004366df5dfb32251abc57c4604f500c70b831dafff0c308e1bef7858776`
