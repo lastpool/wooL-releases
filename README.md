@@ -2,7 +2,7 @@
 
 💬 [Join wooL on Discord](https://discord.gg/cNrZR9qhUx) · ☕ [Support on Ko-fi](https://ko-fi.com/lastpool)
 
-**[Download wooL 0.1.0 for Windows x64](https://github.com/lastpool/wooL-releases/releases/tag/v0.1.0)**
+**[Download wooL 0.1.1 for Windows x64](https://github.com/lastpool/wooL-releases/releases/tag/v0.1.1)**
 
 wooL is a standalone Windows x64 compatibility layer that runs a console title on a PC, from a copy of the game that you supply. It focuses on steady frame rates, few stutters, and a first start that's ready when you enter the world.
 
@@ -16,8 +16,8 @@ wooL is a standalone Windows x64 compatibility layer that runs a console title o
 
 ## Quick start
 
-1. Download `wooL-0.1.0.zip` and `wooL-0.1.0.zip.sha256` from the [release](https://github.com/lastpool/wooL-releases/releases/tag/v0.1.0).
-2. Check the hash with `Get-FileHash -Algorithm SHA256 .\wooL-0.1.0.zip` in PowerShell, and compare it with the `.sha256` file.
+1. Download `wooL-0.1.1.zip` and `wooL-0.1.1.zip.sha256` from the [release](https://github.com/lastpool/wooL-releases/releases/tag/v0.1.1).
+2. Check the hash with `Get-FileHash -Algorithm SHA256 .\wooL-0.1.1.zip` in PowerShell, and compare it with the `.sha256` file.
 3. Extract the ZIP to a folder of your own, outside the game's folder.
 4. Run `wool-launcher.exe`, and choose the folder of your own copy of the game. You're asked once.
 5. Press **Play**.
@@ -25,6 +25,25 @@ wooL is a standalone Windows x64 compatibility layer that runs a console title o
 **The first start** reads the shaders from your own game files and prepares all of them in the launcher, before the game opens. It takes about 10 minutes, once. After that the game opens with nothing left to prepare, and later starts are fast.
 
 The first time, Windows asks once for permission to set NVIDIA's shader cache size for `wool.exe`.
+
+**Console profile:** **Auto** plays as the Series S, the lighter profile. If your graphics card has 16 GB or more, pick the Series X (**high**) in the launcher's settings.
+
+**Already on 0.1.0?** The launcher offers 0.1.1 when it opens. The first start after the update translates the shaders again, about 3 minutes, once.
+
+## What's in 0.1.1
+
+- **Clearer picture:**
+  - DLSS uses preset K by default (`WOOL_DLSS_PRESET` still picks another).
+  - DLSS's picture is sharpened with AMD RCAS at 0.2 by default, safe for HDR. Set it, or turn it off, in the settings menu.
+  - Textures use the second level-of-detail bias the console sets for them, so distant signs, walls and road lines are sharper. `WOOL_SECONDARY_MIP_BIAS=0` turns it off.
+- **Lighter on the CPU:** the release is built as one optimised program, and wool.exe uses the mimalloc allocator. Busy streets keep the graphics card busier.
+- **Series S by default:** Auto now plays as the Series S on every card; a choice you made stays.
+- **Frame generation on the performance card:** with frame generation on, the big figure is the rate on screen and the game's own rate sits beside it. Frame generation stays off by default.
+- **Stability:**
+  - Ray-tracing structure updates that don't match their structure are built in full, which avoids a known cause of "device removed".
+  - A lock-balance fix for buffers the game writes, and a safe read of shader data.
+  - A shader instruction (`v_interp_p2_f16`) now writes the half it is asked to.
+- **First start:** the shipped shader list is refreshed (90,170 pipelines).
 
 ## What's in 0.1.0
 
@@ -100,4 +119,4 @@ The same PC: 137 minutes of gameplay (1,645 five-second windows; menus and loadi
 
 wooL is free software under the GNU General Public License, version 3 or later. The source code is at [lastpool/wooL](https://github.com/lastpool/wooL). Third-party components and their licenses are listed in `THIRD-PARTY-NOTICES.txt` in the ZIP.
 
-**SHA-256 of `wooL-0.1.0.zip`:** `f689004366df5dfb32251abc57c4604f500c70b831dafff0c308e1bef7858776`
+**SHA-256 of `wooL-0.1.1.zip`:** `dfa63f97d4f9a961ea10430eef0b65e0dfc9b261fb1b6c9d96fcd452ac511cb4`
