@@ -2,7 +2,7 @@
 
 💬 [Join wooL on Discord](https://discord.gg/cNrZR9qhUx) · ☕ [Support on Ko-fi](https://ko-fi.com/lastpool)
 
-**[Download wooL 0.1.2 for Windows x64](https://github.com/lastpool/wooL-releases/releases/tag/v0.1.2)**
+**[Download wooL 0.1.3 for Windows x64](https://github.com/lastpool/wooL-releases/releases/tag/v0.1.3)**
 
 wooL is a standalone Windows x64 compatibility layer that runs a console title on a PC, from a copy of the game that you supply. It focuses on steady frame rates, few stutters, and a first start that's ready when you enter the world.
 
@@ -16,8 +16,8 @@ wooL is a standalone Windows x64 compatibility layer that runs a console title o
 
 ## Quick start
 
-1. Download `wooL-0.1.2.zip` and `wooL-0.1.2.zip.sha256` from the [release](https://github.com/lastpool/wooL-releases/releases/tag/v0.1.2).
-2. Check the hash with `Get-FileHash -Algorithm SHA256 .\wooL-0.1.2.zip` in PowerShell, and compare it with the `.sha256` file.
+1. Download `wooL-0.1.3.zip` and `wooL-0.1.3.zip.sha256` from the [release](https://github.com/lastpool/wooL-releases/releases/tag/v0.1.3).
+2. Check the hash with `Get-FileHash -Algorithm SHA256 .\wooL-0.1.3.zip` in PowerShell, and compare it with the `.sha256` file.
 3. Extract the ZIP to a folder of your own, outside the game's folder.
 4. Run `wool-launcher.exe`, and choose the folder of your own copy of the game. You're asked once.
 5. Press **Play**.
@@ -28,7 +28,15 @@ The first time, Windows asks once for permission to set NVIDIA's shader cache si
 
 **Console profile:** **Auto** plays as the Series S, the lighter profile. If your graphics card has 16 GB or more, pick the Series X (**high**) in the launcher's settings.
 
-**Already on 0.1.1?** The launcher offers 0.1.2 when it opens. The shaders are not translated again this time.
+**Already on 0.1.2?** The launcher offers 0.1.3 when it opens. The shaders are not translated again this time.
+
+## What's in 0.1.3
+
+- **A new launcher:** a new look, a **Game Settings** page with the in-game menu's options before you start, a card-memory estimate for your settings with the last session's real figure, and the console profiles named **Xbox Series X** and **Xbox Series S**.
+- **wooL in the pause menu:** **wooL Settings** and **Exit Game** sit under the game's Settings; the Store row is hidden. `WOOL_PAUSE_ENTRY=0` turns this off.
+- **First person:** F1 or a short click of the right stick switches it. The wooL menu opens with **Ctrl+F1** or **Shift+F1**, the pause menu's row, or View + Menu on a controller.
+- **A new performance panel (F2)**, in all three sizes.
+- **A cleaner settings menu:** rows that did nothing are gone, and the DLSS preset (K, L or M) can be chosen.
 
 ## What's in 0.1.2
 
@@ -130,4 +138,4 @@ The same PC: 137 minutes of gameplay (1,645 five-second windows; menus and loadi
 
 wooL is free software under the GNU General Public License, version 3 or later. The source code is at [lastpool/wooL](https://github.com/lastpool/wooL). Third-party components and their licenses are listed in `THIRD-PARTY-NOTICES.txt` in the ZIP.
 
-**SHA-256 of `wooL-0.1.2.zip`:** `92fd55882909ce53c9b1064fc7f36ece1ba80df413f28883ae6147f018875c14`
+**SHA-256 of `wooL-0.1.3.zip`:** `179f6d162784f5eb36ac5bffbed6f876f9ffb1093f4d3653d6e28c368e39d8a9`
