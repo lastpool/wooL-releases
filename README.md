@@ -2,11 +2,11 @@
 
 💬 [Join wooL on Discord](https://discord.gg/cNrZR9qhUx) · ☕ [Support on Ko-fi](https://ko-fi.com/lastpool)
 
-**[Download wooL 0.1.3 for Windows x64](https://github.com/lastpool/wooL-releases/releases/tag/v0.1.3)**
+**[Download wooL 0.1.4 for Windows x64](https://github.com/lastpool/wooL-releases/releases/tag/v0.1.4)**
 
 wooL is a standalone Windows x64 compatibility layer that runs a console title on a PC, from a copy of the game that you supply. It focuses on steady frame rates, few stutters, and a first start that's ready when you enter the world.
 
-**This repository and its release ZIP contain no game files, game assets, saves or caches.** You supply your own copy of the game. wooL is independent of the game's developer and publisher.
+**This release ZIP contains no game files, saves or caches.** You supply your own copy of the game. wooL is independent of the game's developer and publisher.
 
 ## Requirements
 
@@ -16,8 +16,8 @@ wooL is a standalone Windows x64 compatibility layer that runs a console title o
 
 ## Quick start
 
-1. Download `wooL-0.1.3.zip` and `wooL-0.1.3.zip.sha256` from the [release](https://github.com/lastpool/wooL-releases/releases/tag/v0.1.3).
-2. Check the hash with `Get-FileHash -Algorithm SHA256 .\wooL-0.1.3.zip` in PowerShell, and compare it with the `.sha256` file.
+1. Download `wooL-0.1.4.zip` and `wooL-0.1.4.zip.sha256` from the [release](https://github.com/lastpool/wooL-releases/releases/tag/v0.1.4).
+2. Check the hash with `Get-FileHash -Algorithm SHA256 .\wooL-0.1.4.zip` in PowerShell, and compare it with the `.sha256` file.
 3. Extract the ZIP to a folder of your own, outside the game's folder.
 4. Run `wool-launcher.exe`, and choose the folder of your own copy of the game. You're asked once.
 5. Press **Play**.
@@ -28,7 +28,25 @@ The first time, Windows asks once for permission to set NVIDIA's shader cache si
 
 **Console profile:** **Auto** plays as the Series S, the lighter profile. If your graphics card has 16 GB or more, pick the Series X (**high**) in the launcher's settings.
 
-**Already on 0.1.2?** The launcher offers 0.1.3 when it opens. The shaders are not translated again this time.
+**Already on 0.1.3?** Close the game and the launcher, keep a copy of the folder, and extract the ZIP over it. Your settings, controls, saves and shader cache stay. The launcher then prepares the new shaders once.
+
+## What's in 0.1.4
+
+- **PS5 Pro profile:** a third console choice, with ray-traced shadows on. It is heavier, so a card with 16 GB is recommended. The Series S stays the default.
+- **Frame-rate cap:** 80, 90, 120 and Auto (your display's rate, at most 120). The default is now 60 instead of 30. Above 60 some movement may run fast. Changing the cap while you play now works as it should.
+- **Settings menu:**
+  - Heavy options wait until you leave the menu. It asks once whether to save them, and applies them together in a couple of seconds.
+  - The DLSS preset changes at once.
+  - The Quit and Restart rows are gone; **Exit Game** is in the pause menu.
+- **DLSS preset L** is the default on GeForce RTX 40 and 50 cards. In our tests it removed small black dots on the ground. Other cards keep K, and a preset you chose stays.
+- **New quality options:** crowd AI updates, hair, ambient light, ground and fog detail. The launcher also has a Shadows section.
+- **Add-ons page:** switch on the paid add-ons you own in the launcher, and the pause menu's Store row lists what each one holds.
+- **Fixes:**
+  - Ray-traced shadows of lamps no longer show square edges, and black squares are much rarer.
+  - Some makeups no longer turn the whole face dark. If a face already has it, put the makeup on again.
+- **First start:** the shipped shader list is refreshed (more than 95,000 pipelines).
+
+**Known issue:** with the PS5 Pro profile a few black squares may still appear now and then.
 
 ## What's in 0.1.3
 
@@ -138,4 +156,4 @@ The same PC: 137 minutes of gameplay (1,645 five-second windows; menus and loadi
 
 wooL is free software under the GNU General Public License, version 3 or later. The source code is at [lastpool/wooL](https://github.com/lastpool/wooL). Third-party components and their licenses are listed in `THIRD-PARTY-NOTICES.txt` in the ZIP.
 
-**SHA-256 of `wooL-0.1.3.zip`:** `179f6d162784f5eb36ac5bffbed6f876f9ffb1093f4d3653d6e28c368e39d8a9`
+**SHA-256 of `wooL-0.1.4.zip`:** `d0e438947ed7db3d2ffad8b7812ca4594eebf5b02ab82ebd764fff87fe5dc6d4`
