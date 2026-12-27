@@ -2,7 +2,7 @@
 
 💬 [Join wooL on Discord](https://discord.gg/cNrZR9qhUx) · ☕ [Support on Ko-fi](https://ko-fi.com/lastpool)
 
-**[Download wooL 0.1.4 for Windows x64](https://github.com/lastpool/wooL-releases/releases/tag/v0.1.4)**
+**[Download wooL 0.4.0 for Windows x64](https://github.com/lastpool/wooL-releases/releases/tag/v0.4.0)**
 
 wooL is a standalone Windows x64 compatibility layer that runs a console title on a PC, from a copy of the game that you supply. It focuses on steady frame rates, few stutters, and a first start that's ready when you enter the world.
 
@@ -16,8 +16,8 @@ wooL is a standalone Windows x64 compatibility layer that runs a console title o
 
 ## Quick start
 
-1. Download `wooL-0.1.4.zip` and `wooL-0.1.4.zip.sha256` from the [release](https://github.com/lastpool/wooL-releases/releases/tag/v0.1.4).
-2. Check the hash with `Get-FileHash -Algorithm SHA256 .\wooL-0.1.4.zip` in PowerShell, and compare it with the `.sha256` file.
+1. Download `wooL-0.4.0.zip` and `wooL-0.4.0.zip.sha256` from the [release](https://github.com/lastpool/wooL-releases/releases/tag/v0.4.0).
+2. Check the hash with `Get-FileHash -Algorithm SHA256 .\wooL-0.4.0.zip` in PowerShell, and compare it with the `.sha256` file.
 3. Extract the ZIP to a folder of your own, outside the game's folder.
 4. Run `wool-launcher.exe`, and choose the folder of your own copy of the game. You're asked once.
 5. Press **Play**.
@@ -28,7 +28,70 @@ The first time, Windows asks once for permission to set NVIDIA's shader cache si
 
 **Console profile:** **Auto** plays as the Series S, the lighter profile. If your graphics card has 16 GB or more, pick the Series X (**high**) in the launcher's settings.
 
-**Already on 0.1.3?** Close the game and the launcher, keep a copy of the folder, and extract the ZIP over it. Your settings, controls, saves and shader cache stay. The launcher then prepares the new shaders once.
+**Coming from 0.1.4 or older?** This version has a new engine, so it prepares the shaders once more. The launcher can remove the old shader files for you. Your saves, settings and mods stay.
+
+## What's in 0.4.0
+
+Everything that changed since 0.1.4.
+
+### Core
+- The wooL engine is all new: graphics, sound and running the game.
+- Shaders are prepared before you play, from a list of 94,296 pipelines.
+- If an update brings a bigger list, only the missing ones are prepared. It does not start over.
+
+### Launcher
+- New options you can change before you enter the game:
+  - Game language, and skipping the intro logos
+  - HDR: on or off, brightness, black level and menu brightness
+  - Screen tearing prevention
+  - A limit on the disk space the shader files use
+  - Varied weather, DLSS 5 and Max Ray Tracing
+- DLSS 5 is greyed out, with the reason, if your card does not support it.
+- It can remove the old shader files for you to free up space.
+
+### Picture
+- **Max Ray Tracing:** one option that improves ray tracing and reflections. It turns on by itself with Series X and PS5 Pro.
+- **Fog and clouds:** fixes to how they are drawn.
+- **Sharpening type:** choose RCAS or CAS.
+- **DLSS preset M** is now the default on RTX 40 and 50 cards.
+- An option for the darkened screen edges while aiming.
+
+### Frame generation
+- Fixed 3x and 4x on RTX 40 cards.
+- Better frame pacing at 3x and 4x.
+- If frame generation stops, the reason is shown.
+
+### Weather
+- Fixed weather that got stuck and never changed.
+- **Varied weather** (new, off by default):
+  - Calm: changes every 5 to 15 minutes
+  - Fast: each weather lasts 10 to 20 seconds
+  - Missions keep the weather the game gives them.
+
+### In-game menu (F1)
+- Clearer sections and simpler wording.
+- If an option needs a restart, it asks you and reopens the game for you.
+
+### Controls
+- New buttons you can assign: quick throw, shoulder swap and dive.
+- Field of view in first person.
+- An option to turn off the DualSense controller's speaker.
+
+### Stability
+- Crash reports hold more detail, so causes are found faster.
+- More protection against crashes.
+- Regular mods now load after the game is ready, not before.
+
+### Small things
+- The wooL icon now shows on the game window.
+- The pause menu map no longer stretches on wide screens.
+- 5.1 sound reaches the speakers even with a headset plugged in.
+
+### Experimental, or not yet tested on real hardware
+- DLSS 5: needs an RTX 50 card and a file from NVIDIA that does not come with wooL.
+- 5.1 sound on real 5.1 speakers.
+- Wide screen on a real wide monitor.
+- AMD and Intel cards.
 
 ## What's in 0.1.4
 
@@ -156,4 +219,4 @@ The same PC: 137 minutes of gameplay (1,645 five-second windows; menus and loadi
 
 wooL is free software under the GNU General Public License, version 3 or later. The source code is at [lastpool/wooL](https://github.com/lastpool/wooL). Third-party components and their licenses are listed in `THIRD-PARTY-NOTICES.txt` in the ZIP.
 
-**SHA-256 of `wooL-0.1.4.zip`:** `d0e438947ed7db3d2ffad8b7812ca4594eebf5b02ab82ebd764fff87fe5dc6d4`
+**SHA-256 of `wooL-0.4.0.zip`:** `65178147fec872698b18da37f78a8872c1cdd859cbf1c5467c694427d8919c54`
