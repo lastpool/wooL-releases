@@ -2,7 +2,7 @@
 
 💬 [Join wooL on Discord](https://discord.gg/cNrZR9qhUx) · ☕ [Support on Ko-fi](https://ko-fi.com/lastpool)
 
-**[Download wooL 0.4.0 for Windows x64](https://github.com/lastpool/wooL-releases/releases/tag/v0.4.0)**
+**[Download wooL 0.5.0 for Windows x64](https://github.com/lastpool/wooL-releases/releases/tag/v0.5.0)**
 
 wooL is a standalone Windows x64 compatibility layer that runs a console title on a PC, from a copy of the game that you supply. It focuses on steady frame rates, few stutters, and a first start that's ready when you enter the world.
 
@@ -16,8 +16,8 @@ wooL is a standalone Windows x64 compatibility layer that runs a console title o
 
 ## Quick start
 
-1. Download `wooL-0.4.0.zip` and `wooL-0.4.0.zip.sha256` from the [release](https://github.com/lastpool/wooL-releases/releases/tag/v0.4.0).
-2. Check the hash with `Get-FileHash -Algorithm SHA256 .\wooL-0.4.0.zip` in PowerShell, and compare it with the `.sha256` file.
+1. Download `wooL-0.5.0.zip` and `wooL-0.5.0.zip.sha256` from the [release](https://github.com/lastpool/wooL-releases/releases/tag/v0.5.0).
+2. Check the hash with `Get-FileHash -Algorithm SHA256 .\wooL-0.5.0.zip` in PowerShell, and compare it with the `.sha256` file.
 3. Extract the ZIP to a folder of your own, outside the game's folder.
 4. Run `wool-launcher.exe`, and choose the folder of your own copy of the game. You're asked once.
 5. Press **Play**.
@@ -28,7 +28,43 @@ The first time, Windows asks once for permission to set NVIDIA's shader cache si
 
 **Console profile:** **Auto** plays as the Series S, the lighter profile. If your graphics card has 16 GB or more, pick the Series X (**high**) in the launcher's settings.
 
-**Coming from 0.1.4 or older?** This version has a new engine, so it prepares the shaders once more. The launcher can remove the old shader files for you. Your saves, settings and mods stay.
+**Coming from 0.4.0?** A part of the shaders is prepared once more at the first start. Your saves, settings and mods stay.
+
+**Coming from 0.1.4 or older?** The engine is new since 0.4.0, so all the shaders are prepared once more. The launcher can remove the old shader files for you. Your saves, settings and mods stay.
+
+## What's in 0.5.0
+
+Everything that changed since 0.4.0.
+
+### Mods page (new in the launcher)
+- Drop a mod or a ZIP on the launcher. It shows what would change before anything is added.
+- Turn each mod on or off, and drag them to set their order.
+- Removing a mod moves it to the `removed` folder, and one click puts it back.
+- If the game does not start, one button turns all mods off.
+- It takes DLL, ASI, RPF and ZIP files.
+- A mod that did not work last time is marked, with the reason.
+- A mod runs with your rights on this PC. Only add mods from people you trust.
+
+### Picture
+- Power cables are clearer from far away.
+- Distant trees and water no longer flicker at dusk.
+- Houses and objects fade in instead of appearing all at once.
+- Cars and objects change smoothly as you get closer to them.
+- Distant trees no longer vanish for a moment while they change.
+- Textures are sharper with DLSS and FSR, and ease off by themselves when the card's memory is nearly full.
+- Trees keep their shape in reflections from farther away.
+- The foam in pools no longer flickers.
+- The sun's shadows stay at full resolution, and surfaces seen at an angle are clearer.
+
+### Frame generation
+- Fixed 3x and 4x stopping at 2x when a mod named `winmm.dll` is installed.
+
+### Stability
+- Prevents a crash when you come back from a long pause.
+- Prevents a crash when the game looks for the nearest person.
+
+### Turning things off
+- Each of the picture changes has its own switch. They are listed in [the source's documentation](https://github.com/lastpool/wooL/blob/main/docs/environment-variables.md).
 
 ## What's in 0.4.0
 
@@ -219,4 +255,4 @@ The same PC: 137 minutes of gameplay (1,645 five-second windows; menus and loadi
 
 wooL is free software under the GNU General Public License, version 3 or later. The source code is at [lastpool/wooL](https://github.com/lastpool/wooL). Third-party components and their licenses are listed in `THIRD-PARTY-NOTICES.txt` in the ZIP.
 
-**SHA-256 of `wooL-0.4.0.zip`:** `65178147fec872698b18da37f78a8872c1cdd859cbf1c5467c694427d8919c54`
+**SHA-256 of `wooL-0.5.0.zip`:** `41fd03d5ec54c333eb59dc553d773d24a5f337c3d79c4a0bb90b3532e5a8034f`
