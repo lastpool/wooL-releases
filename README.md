@@ -57,7 +57,7 @@ Everything that changed since 0.4.0.
 - The sun's shadows stay at full resolution, and surfaces seen at an angle are clearer.
 
 ### Frame generation
-- Fixed 3x and 4x stopping at 2x when a mod named `winmm.dll` is installed.
+- Fixed a conflict between 3x and 4x frame generation and some mods.
 
 ### Stability
 - Prevents a crash when you come back from a long pause.
