@@ -2,7 +2,7 @@
 
 💬 [Join wooL on Discord](https://discord.gg/cNrZR9qhUx) · ☕ [Support on Ko-fi](https://ko-fi.com/lastpool)
 
-**[Download wooL 0.6.0 for Windows x64](https://github.com/lastpool/wooL-releases/releases/tag/v0.6.0)**
+**[Download wooL 0.6.1 for Windows x64](https://github.com/lastpool/wooL-releases/releases/tag/v0.6.1)**
 
 wooL is a standalone Windows x64 compatibility layer that runs a console title on a PC, from a copy of the game that you supply. It focuses on steady frame rates, few stutters, and a first start that's ready when you enter the world.
 
@@ -16,8 +16,8 @@ wooL is a standalone Windows x64 compatibility layer that runs a console title o
 
 ## Quick start
 
-1. Download `wooL-0.6.0.zip` and `wooL-0.6.0.zip.sha256` from the [release](https://github.com/lastpool/wooL-releases/releases/tag/v0.6.0).
-2. Check the hash with `Get-FileHash -Algorithm SHA256 .\wooL-0.6.0.zip` in PowerShell, and compare it with the `.sha256` file.
+1. Download `wooL-0.6.1.zip` and `wooL-0.6.1.zip.sha256` from the [release](https://github.com/lastpool/wooL-releases/releases/tag/v0.6.1).
+2. Check the hash with `Get-FileHash -Algorithm SHA256 .\wooL-0.6.1.zip` in PowerShell, and compare it with the `.sha256` file.
 3. Extract the ZIP to a folder of your own, outside the game's folder.
 4. Run `wool-launcher.exe`, and choose the folder of your own copy of the game. You're asked once.
 5. Press **Play**.
@@ -28,9 +28,25 @@ The first time, Windows asks once for permission to set NVIDIA's shader cache si
 
 **Console profile:** **Auto** plays as the Series S, the lighter profile. If your graphics card has 16 GB or more, pick the Series X (**high**) in the launcher's settings.
 
-**Coming from 0.4.0 or 0.5.0?** A part of the shaders may be prepared once more at the first start. Your saves, settings and mods stay.
+**Coming from 0.4.0, 0.5.0 or 0.6.0?** A part of the shaders may be prepared once more at the first start. Your saves, settings and mods stay.
 
 **Coming from 0.1.4 or older?** The engine is new since 0.4.0, so all the shaders are prepared once more. The launcher can remove the old shader files for you. Your saves, settings and mods stay.
+
+## What's in 0.6.1
+
+Everything that changed since 0.6.0.
+
+### Room light
+- A room with a window no longer turns brighter and darker as you move the camera toward the window.
+- The light now changes smoothly when you walk in or out through the door, not when you look around.
+- The view through a window is slightly brighter from inside.
+
+### Launcher: Versions page
+- Each version now shows what was new in it, in Arabic and English.
+- Click a version to open its notes. The notes of your current version are open from the start.
+
+### First start
+- The shipped shader list is refreshed with what came up in recent play.
 
 ## What's in 0.6.0
 
@@ -274,4 +290,4 @@ The same PC: 137 minutes of gameplay (1,645 five-second windows; menus and loadi
 
 wooL is free software under the GNU General Public License, version 3 or later. The source code is at [lastpool/wooL](https://github.com/lastpool/wooL). Third-party components and their licenses are listed in `THIRD-PARTY-NOTICES.txt` in the ZIP.
 
-**SHA-256 of `wooL-0.6.0.zip`:** `4d04269122a5d75207532f55e9d2b68ac93ab6dbe9448261f27a453de638900d`
+**SHA-256 of `wooL-0.6.1.zip`:** `efedfbd3625b0ce5049ba98e650e25196f14e017342cb5c7137187dcf88ff354`
